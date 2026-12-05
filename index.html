@@ -242,6 +242,7 @@
       .x-appshot--tall { aspect-ratio: 3 / 5; object-fit: cover; object-position: top center; }
       .x-cover--square { aspect-ratio: 1 / 1; object-fit: cover; }
       .x-shop { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+      .x-shop--even { align-items: stretch; }
       .x-tilecard { display: flex; flex-direction: column; text-decoration: none; min-height: 260px; transition: transform var(--dur-quick) var(--ease-out), border-color var(--dur-quick) var(--ease-out); }
       .x-tilecard:hover { transform: translateY(-4px); border-color: var(--x-gold); }
       .x-tilecard .x-num { font: 400 20px/1 var(--x-serif); color: var(--x-gold); margin-bottom: auto; }
@@ -499,9 +500,9 @@
               <p class="x-kicker">Shop</p>
               <h2 class="x-h2" id="shop-h">Take a piece <em>home</em></h2>
             </div>
-            <div class="x-shop x-reveal">
+            <div class="x-shop x-shop--even x-reveal">
               <a class="x-card x-tilecard" href="https://chuckroelofsphotography.pixieset.com/photoprintstore/" target="_blank" rel="noopener">
-                <img class="x-appshot" src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/prints-berries.jpg" alt="Frost-covered red berries in snow" width="1600" height="1059" loading="lazy" />
+                <img class="x-appshot x-appshot--tall" src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/prints-berries-tall.jpg" alt="Frost-covered red berries in snow" width="720" height="1200" loading="lazy" />
                 <span class="x-num" aria-hidden="true">01</span>
                 <h3 class="x-h3">Prints</h3>
                 <p>Fine art photo prints from $3.</p>
@@ -515,7 +516,7 @@
                 <span class="x-arrow">Shop merch →</span>
               </a>
               <a class="x-card x-tilecard" href="https://www.lulu.com/shop/chuck-roelofs/chucks-2027-photo-wall-calendar/paperback/product-p68k5qr.html?page=1&amp;pageSize=4" target="_blank" rel="noopener">
-                <img class="x-appshot" src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/calendar-2027-cover.jpg" alt="2027 calendar cover: lake sunset with two docks" width="1600" height="853" loading="lazy" />
+                <img class="x-appshot x-appshot--tall" src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/calendar-2027-cover-tall.jpg" alt="2027 calendar cover: lake sunset with docks" width="720" height="1200" loading="lazy" />
                 <span class="x-num" aria-hidden="true">03</span>
                 <h3 class="x-h3">2027 Calendar</h3>
                 <p>A year of Minnesota photography for your wall. $25.</p>
