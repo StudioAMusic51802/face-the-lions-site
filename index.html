@@ -3,18 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Face The Lions Studio | Music • Photography • Creative Technology</title>
-    <meta name="description" content="Face The Lions Studio — the music, photography, and web apps of Chuck Roelofs. New single Gospel PowerPoint — out now." />
+    <title>Face The Lions Studio | Music • Photography</title>
+    <meta name="description" content="Face The Lions Studio — the music, photography, and web apps of Chuck Roelofs. New single “Lifted Me Up” by Face The Lions — out Monday, December 7, 2026." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://cgr-creative.com/" />
-    <meta property="og:title" content="Face The Lions Studio | Music • Photography • Creative Technology" />
-    <meta property="og:description" content="The music, photography, and web apps of Chuck Roelofs. New single Gospel PowerPoint — out now." />
+    <meta property="og:title" content="Face The Lions Studio | Music • Photography" />
+    <meta property="og:description" content="The music, photography, and web apps of Chuck Roelofs. New single “Lifted Me Up” by Face The Lions — out Monday, December 7, 2026." />
     <meta property="og:image" content="https://cgr-creative.com/og-face-the-lions-v2.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Face The Lions Studio | Music • Photography • Creative Technology" />
-    <meta name="twitter:description" content="The music, photography, and web apps of Chuck Roelofs. New single Gospel PowerPoint — out now." />
+    <meta name="twitter:title" content="Face The Lions Studio | Music • Photography" />
+    <meta name="twitter:description" content="The music, photography, and web apps of Chuck Roelofs. New single “Lifted Me Up” by Face The Lions — out Monday, December 7, 2026." />
     <meta name="twitter:image" content="https://cgr-creative.com/og-face-the-lions-v2.jpg" />
     <script type="application/ld+json">
     {
@@ -67,7 +67,7 @@
         --x-pad: clamp(20px, 5vw, 64px);
         --x-max: 1240px;
       }
-      html { color-scheme: dark; }
+      html { color-scheme: dark; scroll-behavior: smooth; }
       body.x-body { background: var(--x-ink); color: var(--x-cream); font-family: var(--x-sans); font-size: 17px; line-height: 1.6; }
       body.x-body::before { content: ""; position: fixed; inset: 0; background: linear-gradient(rgba(8, 8, 12, 0.55), rgba(8, 8, 12, 0.55)), url("smoke-bg.jpg") center / cover no-repeat; pointer-events: none; z-index: 0; }
       .page.x-site { max-width: none; padding: 0; gap: 0; display: block; position: relative; z-index: 1; }
@@ -204,8 +204,15 @@
       /* signup band */
       .x-band { background: radial-gradient(90% 120% at 50% 0%, rgba(224, 159, 45, 0.18), transparent 60%), linear-gradient(180deg, rgba(23, 19, 11, 0.55), rgba(11, 11, 14, 0.35)); border-block: 1px solid var(--x-line); text-align: center; }
       .x-band .x-lead { margin-inline: auto; }
-      .x-form { margin: 36px auto 0; max-width: 560px; background: var(--x-cream); border-radius: 20px; padding: 10px; box-shadow: 0 0 0 1px var(--x-gold), 0 20px 60px rgba(0, 0, 0, 0.5); overflow: hidden; }
+      .x-form { margin: 0; max-width: 560px; background: var(--x-ink-2); border: 1px solid var(--x-line); border-radius: 20px; padding: 18px; box-shadow: 0 0 0 1px var(--x-gold), 0 20px 60px rgba(0, 0, 0, 0.5); overflow: hidden; }
       .x-form iframe { display: block; margin: 0 auto; max-width: 100%; border: 0; }
+
+      /* wallpaper + signup */
+      .x-wall { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 48px); align-items: center; margin-top: 36px; text-align: left; }
+      .x-wall__img { margin: 0; border-radius: 20px; overflow: hidden; border: 1px solid var(--x-gold); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5); }
+      .x-wall__img img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+      .x-wall__img figcaption { padding: 12px 16px; font: 600 14px/1.4 var(--x-sans); color: var(--x-gold); background: var(--x-ink-2); }
+      @media (max-width: 820px) { .x-wall { grid-template-columns: minmax(0, 1fr); } .x-form { margin-inline: auto; } }
 
       /* music */
       .x-music { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 16px; }
@@ -223,6 +230,8 @@
       /* shop */
       .x-appshot { display: block; width: calc(100% + 2 * clamp(24px, 3vw, 36px)); max-width: none; margin: calc(-1 * clamp(24px, 3vw, 36px)) calc(-1 * clamp(24px, 3vw, 36px)) 20px; height: auto; aspect-ratio: 16 / 10; flex: 0 0 auto; object-fit: cover; object-position: top center; border-bottom: 1px solid var(--x-line); }
       .x-appshot--soon { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(212, 168, 75, 0.14), rgba(0, 0, 0, 0.35)); color: var(--x-gold); font: 400 clamp(22px, 2.4vw, 30px)/1 var(--x-serif); letter-spacing: 0.02em; }
+      .x-appshot--center { object-position: center; }
+      .x-cover--square { object-fit: contain; background: #000; }
       .x-shop { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
       .x-tilecard { display: flex; flex-direction: column; text-decoration: none; min-height: 260px; transition: transform var(--dur-quick) var(--ease-out), border-color var(--dur-quick) var(--ease-out); }
       .x-tilecard:hover { transform: translateY(-4px); border-color: var(--x-gold); }
@@ -238,17 +247,22 @@
       .x-social { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; list-style: none; margin: 0; padding: 0; }
       .x-social a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; text-decoration: none; font: 500 15px/1 var(--x-sans); border-radius: 999px; }
       .x-social a:hover { color: var(--x-gold); background: rgba(200, 162, 74, 0.08); }
+      .x-foot__nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; list-style: none; margin: 0; padding: 0; }
+      .x-foot__nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; text-decoration: none; font: 500 15px/1 var(--x-sans); color: var(--x-cream-2); border-radius: 999px; }
+      .x-foot__nav a:hover { color: var(--x-gold); background: rgba(200, 162, 74, 0.08); }
+      .x-foot__contact { margin: 0; }
+      .x-foot__contact a { color: var(--x-gold); text-decoration: none; }
+      .x-foot__contact a:hover { text-decoration: underline; }
 
       /* views */
       .x-links a[aria-current="page"] { color: var(--x-gold); }
-      .x-routed [data-view]:not(.is-view) { display: none; }
-      .x-routed .x-sec[data-view]:not([data-view="home"]) { padding-top: clamp(92px, 8vw, 112px) !important; }
 
       /* fade-up */
       .x-js .x-reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out); }
       .x-js .x-reveal.is-in { opacity: 1; transform: none; }
 
       @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
         .x-eye i, .x-ticker__label i { animation: none; }
         .x-ticker__track { animation: none; }
         .x-ticker__track { width: auto; }
@@ -285,7 +299,7 @@
       </header>
 
       <main>
-        <section class="x-hero" aria-label="Introduction" data-view="home">
+        <section class="x-hero" id="home" aria-label="Introduction" data-view="home">
           <div class="x-wrap">
             <h1><img class="x-hero__banner" src="face-the-lions-banner.jpg" alt="Face The Lions Studio: Sight is not the same as vision" width="2048" height="1024" /></h1>
           </div>
@@ -369,7 +383,6 @@
             <div class="x-reveal">
               <div class="x-card x-card--glow">
                 <p class="x-label">Watch My Story</p>
-                <h3 class="x-h3">Sight Is Not The Same As Vision</h3>
                 <p class="x-small">The story behind the tagline.</p>
                 <div class="x-btns">
                   <a class="x-btn x-btn--solid" href="https://www.youtube.com/watch?v=Qz2YrrvZ0xY" target="_blank" rel="noopener">Watch My Story</a>
@@ -399,11 +412,11 @@
                 <figcaption>Boardwalk through the reeds</figcaption>
               </figure>
               <figure class="x-tile x-t-b">
-                <img src="sun-grass.jpg" alt="The sun glowing low behind tall wild grass" loading="lazy" />
+                <img src="sun-grass.jpg" alt="The sun glowing low behind tall wild grass" />
                 <figcaption>Sun behind tall grass</figcaption>
               </figure>
               <figure class="x-tile x-t-c">
-                <img src="birches.jpg" alt="White birch trunks standing together in a grove" loading="lazy" />
+                <img src="birches.jpg" alt="White birch trunks standing together in a grove" />
                 <figcaption>Birches</figcaption>
               </figure>
               <div class="x-t-cap">
@@ -411,7 +424,7 @@
                 <p class="x-big">The beauty people walk past.</p>
               </div>
               <figure class="x-tile x-t-d">
-                <img src="purple-flower.jpg" alt="Close-up of a purple flower's petals in soft light" loading="lazy" />
+                <img src="purple-flower.jpg" alt="Close-up of a purple flower's petals in soft light" />
                 <figcaption>Purple flower close-up</figcaption>
               </figure>
             </div>
@@ -424,26 +437,6 @@
           </div>
         </section>
 
-        <section class="x-sec x-band" id="contact" data-view="contact" aria-labelledby="contact-h">
-          <div class="x-wrap x-reveal" style="text-align:center; margin-bottom: clamp(56px, 7vw, 88px);">
-            <p class="x-kicker">Contact</p>
-            <h2 class="x-h2">Get in <em>touch</em></h2>
-            <p class="x-lead">Questions about prints, music, or a project? Send me a note.</p>
-            <div class="x-btns" style="justify-content:center;">
-              <a class="x-btn x-btn--solid" href="mailto:cf51802002@gmail.com">Email Chuck</a>
-            </div>
-            <p style="margin-top:14px; color: var(--x-cream-2, #cfc6b8); font-size:15px;">cf51802002@gmail.com</p>
-          </div>
-          <div class="x-wrap x-reveal">
-            <div class="x-eye x-eye--center" aria-hidden="true"><i></i></div>
-            <p class="x-kicker">Free for your phone</p>
-            <h2 class="x-h2" id="contact-h">Get a free <em>wallpaper</em></h2>
-            <p class="x-lead">Join my list and get Fire on the Ice, a winter sunset over First Lake, free for your phone. Plus my Print of the Month and new music first. No spam, ever.</p>
-            <div class="x-form">
-              <iframe width="540" height="305" src="https://cb2490e3.sibforms.com/v2/serve/MUIFADksDUmJh3bNFGKoMNkxIOTIhWBaKgz7XtfTpb_V3ojx-zUvclAq0ZyLfw4NDnmXL69sb5A9NesF-eYZeROg34Bc9iKlBVZHD4wWYsxFNuB1oAALrp7ty_lV8wdOk5ZzoQnBtLD9aMvPWVBvGN7v7nA-w11IAaB7dCzuKlusxx561nhEKoUiEfIE_R0WmZsUMArLGawHtFh5nw==" frameborder="0" scrolling="auto" allowfullscreen title="Sign up for the free wallpaper"></iframe>
-            </div>
-          </div>
-        </section>
 
         <section class="x-sec" id="music" data-view="music" aria-labelledby="music-h">
           <div class="x-wrap">
@@ -453,6 +446,7 @@
             </div>
             <div class="x-music x-reveal">
               <article class="x-card x-release">
+                <img class="x-appshot x-cover--square" src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/gospel-powerpoint-cover.jpg" alt="Gospel PowerPoint cover art: gold Gospel lettering over a stained-glass cross with a dove" width="1200" height="1200" loading="lazy" />
                 <p class="x-tag"><i aria-hidden="true"></i>Out now</p>
                 <h3>Gospel PowerPoint</h3>
                 <p class="x-lead">The new gospel single.</p>
@@ -461,6 +455,7 @@
                 </div>
               </article>
               <article class="x-card">
+                <img class="x-appshot x-cover--square" src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/jump-crowned-cover.jpg" alt="Crowned In Sacrifice album art: a burning cross with a gold crown" width="1200" height="1200" loading="lazy" />
                 <p class="x-label">Featured track</p>
                 <h3 class="x-h3">Jump</h3>
                 <div class="x-btns">
@@ -468,6 +463,7 @@
                 </div>
               </article>
               <article class="x-card">
+                <img class="x-appshot" src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/metal-life-banner.jpg" alt="Face The Lions smoky gold banner" width="1600" height="595" loading="lazy" />
                 <p class="x-label">Playlist</p>
                 <h3 class="x-h3">Metal Life</h3>
                 <p class="x-small">Faith-driven metal and hard rock.</p>
@@ -496,18 +492,21 @@
             </div>
             <div class="x-shop x-reveal">
               <a class="x-card x-tilecard" href="https://chuckroelofsphotography.pixieset.com/photoprintstore/" target="_blank" rel="noopener">
+                <img class="x-appshot" src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/prints-berries.jpg" alt="Frost-covered red berries in snow" width="1600" height="1059" loading="lazy" />
                 <span class="x-num" aria-hidden="true">01</span>
                 <h3 class="x-h3">Prints</h3>
                 <p>Fine art photo prints from $3.</p>
                 <span class="x-arrow">Shop prints →</span>
               </a>
               <a class="x-card x-tilecard" href="https://app.amazecommerce.com/shop/cgr-creative" target="_blank" rel="noopener">
+                <img class="x-appshot x-appshot--center" src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/merch-face-the-lions-tee.jpg" alt="Model wearing the black Face The Lions tee with gold cracked lettering" width="1120" height="2240" loading="lazy" />
                 <span class="x-num" aria-hidden="true">02</span>
                 <h3 class="x-h3">Merch</h3>
                 <p>The CGR Creative merch store.</p>
                 <span class="x-arrow">Shop merch →</span>
               </a>
               <a class="x-card x-tilecard" href="https://www.lulu.com/shop/chuck-roelofs/chucks-2027-photo-wall-calendar/paperback/product-p68k5qr.html?page=1&amp;pageSize=4" target="_blank" rel="noopener">
+                <img class="x-appshot" src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/calendar-2027-cover.jpg" alt="2027 calendar cover: lake sunset with two docks" width="1600" height="853" loading="lazy" />
                 <span class="x-num" aria-hidden="true">03</span>
                 <h3 class="x-h3">2027 Calendar</h3>
                 <p>A year of Minnesota photography for your wall. $25.</p>
@@ -564,11 +563,48 @@
             </div>
           </div>
         </section>
+        <section class="x-sec x-band" id="contact" data-view="contact" aria-labelledby="contact-h">
+          <div class="x-wrap x-reveal" style="text-align:center; margin-bottom: clamp(56px, 7vw, 88px);">
+            <p class="x-kicker">Contact</p>
+            <h2 class="x-h2">Get in <em>touch</em></h2>
+            <p class="x-lead">Questions about prints, music, or a project? Send me a note.</p>
+            <div class="x-btns" style="justify-content:center;">
+              <a class="x-btn x-btn--solid" href="mailto:cf51802002@gmail.com">Email Chuck</a>
+            </div>
+            <p style="margin-top:14px; color: var(--x-cream-2, #cfc6b8); font-size:15px;">cf51802002@gmail.com</p>
+          </div>
+          <div class="x-wrap x-reveal">
+            <div class="x-eye x-eye--center" aria-hidden="true"><i></i></div>
+            <p class="x-kicker">Free for your phone</p>
+            <h2 class="x-h2" id="contact-h">Get a free <em>wallpaper</em></h2>
+            <p class="x-lead">Join my list and get Fire on the Ice, a winter sunset over First Lake, free for your phone. Plus my Print of the Month and new music first. No spam, ever.</p>
+            <div class="x-wall">
+              <figure class="x-wall__img">
+                <img src="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/fire-on-the-ice.jpg" alt="Fire on the Ice: a fiery winter sunset over a partly frozen lake" width="1600" height="1066" loading="lazy" />
+                <figcaption>Fire on the Ice — your free wallpaper</figcaption>
+              </figure>
+              <div class="x-form">
+                <iframe width="540" height="305" src="https://cb2490e3.sibforms.com/v2/serve/MUIFADksDUmJh3bNFGKoMNkxIOTIhWBaKgz7XtfTpb_V3ojx-zUvclAq0ZyLfw4NDnmXL69sb5A9NesF-eYZeROg34Bc9iKlBVZHD4wWYsxFNuB1oAALrp7ty_lV8wdOk5ZzoQnBtLD9aMvPWVBvGN7v7nA-w11IAaB7dCzuKlusxx561nhEKoUiEfIE_R0WmZsUMArLGawHtFh5nw==" frameborder="0" scrolling="auto" allowfullscreen title="Sign up for the free wallpaper"></iframe>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer class="x-foot">
         <div class="x-wrap x-foot__inner">
           <div class="x-eye x-eye--center" aria-hidden="true"><i></i></div>
+          <nav aria-label="Footer">
+            <ul class="x-foot__nav">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#photography">Photography</a></li>
+              <li><a href="#music">Music</a></li>
+              <li><a href="#apps">Apps</a></li>
+              <li><a href="#shop">Shop</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
           <ul class="x-social" aria-label="Follow">
             <li><a href="https://www.facebook.com/CGRCreative58" target="_blank" rel="noopener">Facebook</a></li>
             <li><a href="https://instagram.com/facethelionsstudio" target="_blank" rel="noopener">Instagram</a></li>
@@ -576,6 +612,7 @@
             <li><a href="https://www.threads.com/@cgr_creative" target="_blank" rel="noopener">Threads</a></li>
             <li><a href="https://chuckroelofs.substack.com" target="_blank" rel="noopener">Substack</a></li>
           </ul>
+          <p class="x-small x-foot__contact"><a href="mailto:cf51802002@gmail.com">cf51802002@gmail.com</a> &nbsp;·&nbsp; <a href="#contact">Get the free wallpaper</a></p>
           <p class="x-small">© 2026 Face The Lions Studio</p>
         </div>
       </footer>
@@ -609,47 +646,22 @@
           });
         }
 
-        /* views with hash routing */
-        var VIEWS = ["home", "about", "photography", "music", "apps", "shop", "contact"];
-        var parts = document.querySelectorAll("[data-view]");
+        /* one long page: nav links scroll to their section */
         var tabs = document.querySelectorAll(".x-links a");
-        var current = null;
-        if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-        document.body.classList.add("x-routed");
-
-        function viewFor(hash) {
-          var id = (hash || "").replace(/^#/, "");
-          if (VIEWS.indexOf(id) > -1) return id;
-          var el = id && document.getElementById(id);
-          var host = el && el.closest && el.closest("[data-view]");
-          return host ? host.getAttribute("data-view") : "home";
-        }
-        function show(view) {
-          [].forEach.call(parts, function (p) { p.classList.toggle("is-view", p.getAttribute("data-view") === view); });
-          [].forEach.call(tabs, function (a) {
-            if (a.getAttribute("href") === "#" + view) a.setAttribute("aria-current", "page");
-            else a.removeAttribute("aria-current");
-          });
-          setOpen(false);
-          window.scrollTo(0, 0);
-          onScroll();
-          if (view !== current) {
-            current = view;
-            reveal(document.querySelector("main"));
-          }
-        }
-        function route() { show(viewFor(location.hash)); }
-        window.addEventListener("hashchange", route);
         [].forEach.call(document.querySelectorAll('a[href^="#"]'), function (a) {
-          a.addEventListener("click", function () {
-            if (a.getAttribute("href") === location.hash || (a.getAttribute("href") === "#home" && !location.hash)) {
-              setOpen(false);
-              window.scrollTo(0, 0);
+          a.addEventListener("click", function (e) {
+            setOpen(false);
+            if (a.closest(".x-links")) {
+              [].forEach.call(tabs, function (t) { t.removeAttribute("aria-current"); });
+              a.setAttribute("aria-current", "page");
+            }
+            if (a.getAttribute("href") === "#home") {
+              e.preventDefault();
+              window.scrollTo({ top: 0, behavior: "smooth" });
             }
           });
         });
-        route();
-        window.addEventListener("load", function () { window.scrollTo(0, 0); onScroll(); });
+        reveal(document);
       })();
     </script>
   </body>
