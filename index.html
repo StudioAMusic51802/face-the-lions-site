@@ -17,6 +17,7 @@
     <meta name="twitter:description" content="The music, photography, and web apps of Chuck Roelofs. New single “Lifted Me Up” by Face The Lions — out Monday, December 7, 2026." />
     <meta name="twitter:image" content="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/og-face-the-lions.jpg" />
     <link rel="preload" as="image" href="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/bg-angel-wings.jpg" />
+    <link rel="preload" as="image" href="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/bg-orbs.jpg" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -69,7 +70,8 @@
         --x-max: 1240px;
       }
       html { color-scheme: dark; scroll-behavior: smooth; }
-      body.x-body { background: var(--x-ink); color: var(--x-cream); font-family: var(--x-sans); font-size: 17px; line-height: 1.6; }
+      body.x-body { position: relative; background: var(--x-ink); color: var(--x-cream); font-family: var(--x-sans); font-size: 17px; line-height: 1.6; }
+      body.x-body::before { content: ""; position: absolute; inset: 0; background: url("https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/bg-orbs.jpg") center top / 100% auto repeat-y; pointer-events: none; z-index: 0; }
       
       .page.x-site { max-width: none; padding: 0; gap: 0; display: block; position: relative; z-index: 1; }
       .x-site a { color: inherit; }
