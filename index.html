@@ -16,8 +16,7 @@
     <meta name="twitter:title" content="Face The Lions Studio | Music • Photography • App Development" />
     <meta name="twitter:description" content="The music, photography, and web apps of Chuck Roelofs. New single “Lifted Me Up” by Face The Lions — out Monday, December 7, 2026." />
     <meta name="twitter:image" content="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/og-face-the-lions.jpg" />
-    <link rel="preload" as="image" href="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/bg-gold-curves-desktop.webp" media="(min-width: 761px)" />
-    <link rel="preload" as="image" href="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/bg-gold-curves-mobile.webp" media="(max-width: 760px)" />
+    <link rel="preload" as="image" href="https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/bg-angel-wings.jpg" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -70,9 +69,8 @@
         --x-max: 1240px;
       }
       html { color-scheme: dark; scroll-behavior: smooth; }
-      body.x-body { position: relative; background: var(--x-ink); color: var(--x-cream); font-family: var(--x-sans); font-size: 17px; line-height: 1.6; }
-      body.x-body::before { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(8, 8, 12, 0.30), rgba(8, 8, 12, 0.30)), url("https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/bg-gold-curves-desktop.webp") center top / 100% auto repeat-y; pointer-events: none; z-index: 0; }
-      @media (max-width: 760px) { body.x-body::before { background: linear-gradient(rgba(8, 8, 12, 0.30), rgba(8, 8, 12, 0.30)), url("https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/bg-gold-curves-mobile.webp") center top / 100% auto repeat-y; } }
+      body.x-body { background: var(--x-ink); color: var(--x-cream); font-family: var(--x-sans); font-size: 17px; line-height: 1.6; }
+      
       .page.x-site { max-width: none; padding: 0; gap: 0; display: block; position: relative; z-index: 1; }
       .x-site a { color: inherit; }
       .x-site :focus-visible { outline: 2px solid var(--x-amber); outline-offset: 3px; }
@@ -119,7 +117,8 @@
       }
 
       /* hero */
-      .x-hero { position: relative; padding-top: 80px; padding-bottom: clamp(48px, 8vh, 88px); }
+      .x-hero { position: relative; padding-top: 80px; padding-bottom: clamp(48px, 8vh, 88px); background: url("https://pub-78fd00460d604d2ca462a606627b1e36.r2.dev/hub/bg-angel-wings.jpg") center bottom / 100% auto no-repeat; }
+      @media (max-width: 760px) { .x-hero { background-size: cover; background-position: center bottom; } }
       .x-hero h1 { margin: 0; }
       .x-hero__banner { display: block; width: 100%; height: auto; border-radius: 16px; }
       .x-hero__copy { display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: clamp(28px, 5vw, 48px); }
@@ -161,7 +160,7 @@
 
       /* mission */
       .x-mission { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
-      .x-card { background: rgba(20, 20, 25, 0.85); border: 1px solid var(--x-line); border-radius: 20px; padding: clamp(24px, 3vw, 36px); position: relative; overflow: hidden; }
+      .x-card { background: var(--x-ink-2); border: 1px solid var(--x-line); border-radius: 20px; padding: clamp(24px, 3vw, 36px); position: relative; overflow: hidden; }
       .x-card--glow::after { content: ""; position: absolute; top: -60px; right: -60px; width: 180px; height: 180px; border-radius: 50%; background: radial-gradient(circle, rgba(224, 159, 45, 0.28), transparent 70%); pointer-events: none; }
       .x-video { margin-top: 28px; }
       .x-video__frame { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1px solid var(--x-line); background: #000; }
@@ -207,7 +206,7 @@
       /* signup band */
       .x-band { background: radial-gradient(90% 120% at 50% 0%, rgba(224, 159, 45, 0.18), transparent 60%), linear-gradient(180deg, rgba(23, 19, 11, 0.55), rgba(11, 11, 14, 0.35)); border-block: 1px solid var(--x-line); text-align: center; }
       .x-band .x-lead { margin-inline: auto; }
-      .x-form { margin: 0; max-width: 560px; background: rgba(20, 20, 25, 0.85); border: 1px solid var(--x-line); border-radius: 20px; padding: 18px; box-shadow: 0 0 0 1px var(--x-gold), 0 20px 60px rgba(0, 0, 0, 0.5); overflow: hidden; }
+      .x-form { margin: 0; max-width: 560px; background: var(--x-ink-2); border: 1px solid var(--x-line); border-radius: 20px; padding: 18px; box-shadow: 0 0 0 1px var(--x-gold), 0 20px 60px rgba(0, 0, 0, 0.5); overflow: hidden; }
       .x-form__title { font: 400 clamp(24px, 2.6vw, 30px)/1.1 var(--x-serif); color: var(--x-cream); margin: 0 0 8px; }
       .x-form__text { font-size: 15px; line-height: 1.55; color: var(--x-cream-2); margin: 0 0 18px; }
       .x-form__row { display: flex; flex-direction: column; gap: 10px; }
